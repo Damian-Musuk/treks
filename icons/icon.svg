@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#2f4a3a"/>
+  <!-- sun -->
+  <circle cx="370" cy="150" r="46" fill="#f2c14e"/>
+  <!-- range of hills -->
+  <path d="M40 360 L150 220 L215 290 L300 170 L472 360 Z" fill="#6f9b7e"/>
+  <path d="M40 360 L150 220 L185 265 L110 360 Z" fill="#8bb399"/>
+  <path d="M300 170 L340 215 L280 360 L235 360 Z" fill="#8bb399"/>
+  <!-- footsteps along the trail -->
+  <g fill="#f2c14e">
+    <ellipse cx="110" cy="430" rx="17" ry="11" transform="rotate(-20 110 430)"/>
+    <ellipse cx="170" cy="404" rx="17" ry="11" transform="rotate(-20 170 404)"/>
+    <ellipse cx="236" cy="420" rx="17" ry="11" transform="rotate(10 236 420)"/>
+    <ellipse cx="300" cy="398" rx="17" ry="11" transform="rotate(-15 300 398)"/>
+    <ellipse cx="364" cy="412" rx="17" ry="11" transform="rotate(10 364 412)"/>
+    <ellipse cx="424" cy="390" rx="17" ry="11" transform="rotate(-15 424 390)"/>
+  </g>
+</svg>

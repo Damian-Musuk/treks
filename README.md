@@ -2,6 +2,8 @@
 
 Offline walk planners, served at **treks.damian-mus.uk**.
 
+The top-level page (`index.html`) has its own manifest and icons (`manifest.webmanifest`, `icons/`), so it can be added to a home screen as *Treks*.
+
 ## Bibbulmun Track (`/bibbulmun/`)
 
 A plain HTML/CSS/JS progressive web app. No build step and no dependencies. Directions on the trail come from AllTrails; this site is for family and friends to follow along, plus Damian's own planning.
